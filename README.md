@@ -12,7 +12,8 @@ A production-style **Retrieval Augmented Generation chatbot** that answers quest
 The project is designed as a recruiter-facing **GenAI engineering portfolio project**. It includes a Streamlit chat interface, FastAPI backend, local offline demo mode, optional OpenAI/Claude integration, source citations, confidence scores, tests, Docker support, and professional documentation.
 
 ---
-<img width="1361" height="632" alt="image" src="https://github.com/user-attachments/assets/bac920e9-c637-4f2e-8ddc-715313756ea8" />
+<img width="1361" height="632" alt="Screenshot 2026-07-02 225558" src="https://github.com/user-attachments/assets/ed698337-194c-48b9-aafe-aa5886237b17" />
+
 
 ## Executive Summary
 
