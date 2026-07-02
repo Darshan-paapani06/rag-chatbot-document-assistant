@@ -1,0 +1,42 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#22c55e"/></marker>
+    <style>
+      .bg{fill:#0f172a}.step{fill:#1e293b;stroke:#22c55e;stroke-width:2;rx:18}.title{font:700 24px Arial;fill:#f8fafc}.label{font:700 17px Arial;fill:#fff}.small{font:400 13px Arial;fill:#cbd5e1}.path{stroke:#22c55e;stroke-width:4;fill:none;marker-end:url(#arrow);stroke-dasharray:14 10;animation:dash 2s linear infinite}@keyframes dash{to{stroke-dashoffset:-48}}.pulse{animation:pulse 1.8s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.75}50%{opacity:1}}
+    </style>
+  </defs>
+  <rect width="1200" height="360" class="bg"/>
+  <text x="45" y="50" class="title">Animated RAG Algorithm Flow</text>
+
+  <rect x="45" y="120" width="150" height="95" class="step pulse"/>
+  <text x="70" y="158" class="label">1. Ingest</text>
+  <text x="70" y="185" class="small">Load documents</text>
+
+  <rect x="245" y="120" width="150" height="95" class="step pulse"/>
+  <text x="270" y="158" class="label">2. Chunk</text>
+  <text x="270" y="185" class="small">Split with overlap</text>
+
+  <rect x="445" y="120" width="150" height="95" class="step pulse"/>
+  <text x="470" y="158" class="label">3. Embed</text>
+  <text x="470" y="185" class="small">Text → vectors</text>
+
+  <rect x="645" y="120" width="150" height="95" class="step pulse"/>
+  <text x="670" y="158" class="label">4. Retrieve</text>
+  <text x="670" y="185" class="small">Similarity search</text>
+
+  <rect x="845" y="120" width="150" height="95" class="step pulse"/>
+  <text x="870" y="158" class="label">5. Prompt</text>
+  <text x="870" y="185" class="small">Context + question</text>
+
+  <rect x="1045" y="120" width="110" height="95" class="step pulse"/>
+  <text x="1070" y="158" class="label">6. Answer</text>
+  <text x="1070" y="185" class="small">Cited output</text>
+
+  <path d="M195 168 L245 168" class="path"/>
+  <path d="M395 168 L445 168" class="path"/>
+  <path d="M595 168 L645 168" class="path"/>
+  <path d="M795 168 L845 168" class="path"/>
+  <path d="M995 168 L1045 168" class="path"/>
+
+  <text x="45" y="285" class="small">The moving arrows represent the runtime handoff: document knowledge is transformed into searchable vectors, then retrieved to ground the LLM response.</text>
+</svg>

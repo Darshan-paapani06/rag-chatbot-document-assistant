@@ -1,0 +1,13 @@
+flowchart LR
+    U[User Question] --> UI[Streamlit UI / FastAPI]
+    UI --> E[Question Embedding]
+    E --> V[(Vector Store)]
+    D[PDF / TXT / MD / DOCX Documents] --> L[Document Loader]
+    L --> C[Text Chunker]
+    C --> DE[Document Embeddings]
+    DE --> V
+    V --> R[Top-K Retrieved Chunks]
+    R --> P[Grounded Prompt Builder]
+    P --> LLM[LLM Provider: OpenAI / Claude / Local]
+    LLM --> A[Answer with Citations]
+    A --> UI

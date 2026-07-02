@@ -1,0 +1,15 @@
+sequenceDiagram
+    participant User
+    participant App
+    participant Embedder
+    participant VectorDB
+    participant LLM
+
+    User->>App: Ask question
+    App->>Embedder: Convert question to vector
+    Embedder-->>App: Query embedding
+    App->>VectorDB: Similarity search
+    VectorDB-->>App: Top-K chunks + scores
+    App->>LLM: Prompt = question + retrieved chunks
+    LLM-->>App: Grounded answer
+    App-->>User: Answer + citations

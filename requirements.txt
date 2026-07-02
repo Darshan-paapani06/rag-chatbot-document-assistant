@@ -1,0 +1,30 @@
+# Core app
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+streamlit==1.41.1
+pydantic==2.10.3
+python-multipart==0.0.19
+python-dotenv==1.0.1
+
+# RAG / LLM ecosystem
+langchain==0.3.11
+langchain-community==0.3.11
+langchain-openai==0.2.12
+openai==1.57.4
+anthropic==0.40.0
+faiss-cpu==1.9.0.post1
+chromadb==0.5.23
+
+# Document parsing
+pypdf==5.1.0
+python-docx==1.1.2
+
+# Data / utilities
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.5.2
+plotly==5.24.1
+
+# Testing
+pytest==8.3.4
+httpx==0.28.1
